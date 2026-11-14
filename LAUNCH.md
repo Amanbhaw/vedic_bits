@@ -25,9 +25,13 @@ I framed each step through Vedic maths / Pingala's binary patterns — honestly 
 mapping, not magic. The benchmark is included and cross-checks that every method
 produces byte-identical output, so you can reproduce the numbers (or correct me).
 
-On an AVX-512 Xeon it's faster than the scalar-CTZ / byte-LUT / VPCOMPRESSB
-references in [X] of [Y] cases; 32,366 correctness checks pass. I'd especially
-value AMD Zen 4 numbers and a comparison against CUB DeviceSelect on a bigger GPU.
+On my dev box (no AVX-512, scalar path) it edges the scalar-CTZ / byte-LUT
+references, and the Python decode runs 13.7x faster than numpy's
+unpackbits+flatnonzero; 32,366 correctness checks pass and the CUDA version is
+verified correct on every density. The AVX-512 fast path (VPCOMPRESSB + the
+density dispatch) is where the real gap should open — I don't have that chip, so
+I'm inviting those numbers rather than inventing them. I'd especially value AMD
+Zen 4 results and a comparison against CUB DeviceSelect on a bigger GPU.
 
 Repo: https://github.com/Amanbhaw/vedic_bits
 
