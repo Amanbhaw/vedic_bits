@@ -29,7 +29,7 @@ On an AVX-512 Xeon it's faster than the scalar-CTZ / byte-LUT / VPCOMPRESSB
 references in [X] of [Y] cases; 32,366 correctness checks pass. I'd especially
 value AMD Zen 4 numbers and a comparison against CUB DeviceSelect on a bigger GPU.
 
-Repo: [GitHub link]
+Repo: https://github.com/Amanbhaw/vedic_bits
 
 ---
 
@@ -56,4 +56,4 @@ not for secret data). If you know a faster way, show me in the comments — I'll
 good benchmark results (with credit) to the repo. Feedback from SIMD/DB/CUDA folks
 very welcome.
 
-Repo: [GitHub link]
+Repo: https://github.com/Amanbhaw/vedic_bits
