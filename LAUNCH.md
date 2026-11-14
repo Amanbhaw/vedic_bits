@@ -52,6 +52,8 @@ on every density. The steps are framed through Pingala's binary mathematics
 (honestly, as a mapping).
 
 Honest limits in the README (AVX-512 needs Ice Lake+/Zen 4+, x86-64 + CUDA only,
-not for secret data). Feedback from SIMD/DB/CUDA folks very welcome.
+not for secret data). If you know a faster way, show me in the comments — I'll add
+good benchmark results (with credit) to the repo. Feedback from SIMD/DB/CUDA folks
+very welcome.
 
 Repo: [GitHub link]

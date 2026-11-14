@@ -35,6 +35,8 @@ Run `make compare` on your own machine — I'd love AMD Zen 4 and newer Intel nu
 
 **Honest limits:** AVX-512 fast path needs Ice Lake+/Zen 4+ (else a scalar fallback runs); x86-64 + CUDA only for now (no ARM/Apple port yet); not for secret data (timing depends on the data). Vedic maths isn't magic — but "work near the base, compute columns in parallel, check cheaply" maps surprisingly well onto how CPUs and GPUs actually work.
 
+👉 If you have a faster approach, I genuinely want to see it — drop it in the comments. And if you run it on a bigger GPU or an AMD Zen 4 chip, please share your numbers; I'll add good results (with credit) to the repo.
+
 🔗 Code + benchmark: [GitHub link]
 Feedback from SIMD / database / compiler / CUDA folks very welcome 🙏
 
