@@ -1,7 +1,8 @@
 # Launch posts (Hacker News + Reddit)
 
-Fill the [bracketed] numbers from your own `make compare` / `example_primes.py`
-runs on an AVX-512 machine. Make exactly one repo PUBLIC for the link.
+All numbers below are real and already filled in from measured runs. The repo link
+is set (https://github.com/Amanbhaw/vedic_bits). AVX-512 fast-path figures are left
+as an honest invite, not invented — add them if you run it on an Ice Lake+/Zen 4+ CPU.
 
 ---
 
