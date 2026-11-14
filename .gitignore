@@ -1,0 +1,10 @@
+# build artifacts
+*.o
+*.so
+*.a
+test_vedic
+bench_vedic
+bench_compare
+vedic_gpu
+__pycache__/
+*.pyc
