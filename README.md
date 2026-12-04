@@ -135,3 +135,7 @@ automatically beat CUB — measure, then claim.
 Bitmap database indexes, search engines, prime sieves, graph algorithms
 (neighbour lists), JSON/CSV structural indexes — anywhere you need the list of
 "which bits are set" from a bitset.
+
+## License — dual (free for open source, paid for proprietary)
+
+Dual-licensed: **AGPL-3.0** (free; keep your work open source, including over a network) OR a **commercial license** for closed-source/proprietary/SaaS use. Commercial license: https://github.com/Amanbhaw · https://fiverr.com/amanbhawsar198 — see `LICENSE`.
